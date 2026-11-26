@@ -434,7 +434,7 @@ My AoC solutions, written in Python.
             <table>
             <tr>
                 <td><a href=2025/day01>1</td>
-                    <td>2</td>
+                    <td><a href=2025/day02>2</td>
                     <td>3</td>
                     <td>4</td>
                     <td>5</td>
