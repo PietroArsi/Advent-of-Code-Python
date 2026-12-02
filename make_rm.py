@@ -2,7 +2,7 @@ import os
 from jinja2 import Template
 from datetime import datetime
 
-years= [int(x) for x in range(2015, datetime.now().year)]#[2015, 2016 ,2017, 2018, 2019, 2020, 2021, 2022, 2023]
+years= [int(x) for x in range(2015, datetime.now().year+1)]#[2015, 2016 ,2017, 2018, 2019, 2020, 2021, 2022, 2023]
 dirnames = [f"day{day:02}" for day in range(1, 26)]
 
 file_check = {}
