@@ -4,3 +4,6 @@ advent-of-code.code-workspace
 venv
 .venv
 .vscode/
+.python-version
+pyproject.toml
+uv.lock
